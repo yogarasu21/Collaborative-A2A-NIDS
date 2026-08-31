@@ -1,0 +1,128 @@
+
+    
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        box-sizing: border-box;
+      }
+      body,
+      html {
+        height: 100%;
+      }
+      body {
+        background: linear-gradient(to bottom, rgb(38, 166, 189), #5bc0db, rgb(255, 255, 255));
+      }
+      h1 {
+        color: #fff;
+        text-shadow: 2px 1px #5bc0db;
+        text-align: center;
+      }
+      .wrapper {
+        position: absolute;
+        width: 55vw;
+        top: 100px;
+        left: 50%;
+        transform: translatex(-50%);
+      }
+      
+      .clip-wrapper {
+        float: left;
+        position: absolute;
+        top: 75px;
+        left: 50%;
+        transform: translatex(-50%);
+        width: 100%;
+      }
+      .text-wrapper {
+        position: relative;
+        top: 25vw;
+        left: 50%;
+        transform: translatex(-50%);
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #fff;
+      }
+      @media (max-width: 600px) {
+        .text-wrapper {
+          top: 40vw;
+        }
+      }
+      .clip-chevron {
+        display: inline-block;
+        clip-path: polygon(100% 0, 100% 88%, 52% 100%, 0 88%, 0 0, 52% 12%);
+      }
+      
+      img {
+        width: 12.75vw;
+        height: 12.75vw;
+      }
+      h3 #team-name {
+        color: #fff;
+        text-align: center;
+      }
+      p {
+        color: #fff;
+        text-align: center;
+      }
+      a.website {
+          position: absolute;
+          bottom: 10px;
+          right: 10px;
+          -webkit-text-decoration: none;
+          text-decoration: none;
+          padding: 5px 20px;
+          background-color: #ffffff;
+          border: 3px solid #80a0c0;
+          color: #6080a0;
+      }
+</style>
+<body>
+    <h1>FOUNDATION</h1>
+    <div class="wrapper">
+      <div class="clip-wrapper">
+        <img src="https://t3.ftcdn.net/jpg/03/53/11/00/360_F_353110097_nbpmfn9iHlxef4EDIhXB1tdTD0lcWhG9.jpg" alt="" class="clip-chevron">
+        <img src="https://t3.ftcdn.net/jpg/03/53/11/00/360_F_353110097_nbpmfn9iHlxef4EDIhXB1tdTD0lcWhG9.jpg" alt="" class="clip-chevron">
+        <img src="https://t3.ftcdn.net/jpg/03/53/11/00/360_F_353110097_nbpmfn9iHlxef4EDIhXB1tdTD0lcWhG9.jpg" alt="" class="clip-chevron">
+        <img src="https://t3.ftcdn.net/jpg/03/53/11/00/360_F_353110097_nbpmfn9iHlxef4EDIhXB1tdTD0lcWhG9.jpg" alt="" class="clip-chevron">
+      </div>
+      <div class="text-wrapper">
+        <h3 id="team-name" style="color: #000000; text-align: center;"><br> </h3>
+        <p id="info" style="color: black;"></p>
+      </div>
+    </div>
+    <a href="{% url 'Home_4' %}" target="_self" class="website">Home</a> 
+</body>
+<script>
+    const chevron = document.querySelectorAll(".clip-chevron");
+    const team = document.querySelector("#team-name");
+    const info = document.querySelector("#info");
+    const text = document.querySelector(".text-wrapper");
+    
+    chevron[0].addEventListener("click", function () {
+      team.innerHTML = "VISHAL S" + "<br>" + "";
+      info.innerHTML =
+        "RMKCET - CSE ";
+    });
+    chevron[1].addEventListener("click", function () {
+      team.innerHTML = "YOGARASU K" + "<br>" + "";
+      info.innerHTML =
+        "RMKCET - CSE";
+    });
+    chevron[2].addEventListener("click", function () {
+      team.innerHTML = "VINAY PRASATH T" + "<br>" + "";
+      info.innerHTML =
+        "RMKCET - CSE";
+    });
+    
+    
+</script>
+</html>
