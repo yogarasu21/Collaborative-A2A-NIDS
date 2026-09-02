@@ -1,8 +1,8 @@
-# Collaborative A2A Agent-Based Framework for Secure and Adaptive Network Intrusion Detection
+# Network Intrusion Detection System Anlytics using Memory Based Learning Approaches.
 
 ## Overview
 
-This repository presents the experimental implementation of a **Collaborative Agent-to-Agent (A2A) Framework for Secure and Adaptive Network Intrusion Detection**.
+This repository presents the experimental implementation of a **Network Intrusion Detection System Anlytics using Memory Based Learning Approaches.**.
 
 The project investigates how collaborative and machine learning-based approaches can be applied to network intrusion detection. The experimental framework evaluates multiple data-processing, oversampling, and classification strategies to improve the identification of malicious network traffic.
 
