@@ -1,4 +1,4 @@
-# Network Intrusion Detection System Anlytics using Memory Based Learning Approaches.
+# Network Intrusion Detection System Analytics using Memory Based Learning Approaches.
 
 ## Overview
 
@@ -26,7 +26,6 @@ This project explores a collaborative agent-based approach to address these chal
 ## Key Features
 
 * Machine learning-based network intrusion detection
-* Collaborative Agent-to-Agent (A2A) framework
 * Multiple experimental configurations
 * ADASYN-based data balancing
 * Extra Trees and Random Forest classification approaches
