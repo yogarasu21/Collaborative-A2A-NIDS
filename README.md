@@ -308,6 +308,6 @@ University of Aizu, Japan
 
 ## Repository
 
-**GitHub:** https://github.com/yogarasu21/Collaborative-A2A-NIDS
+**GitHub:** https://github.com/yogarasu21/NIDS
 
 If you find this project useful, please consider giving the repository a star.
