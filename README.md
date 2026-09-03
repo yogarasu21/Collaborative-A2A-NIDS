@@ -117,13 +117,13 @@ The dataset is used for preprocessing, model training, and experimental evaluati
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yogarasu21/Collaborative-A2A-NIDS.git
+git clone https://github.com/yogarasu21/NIDS.git
 ```
 
 Move into the project directory:
 
 ```bash
-cd Collaborative-A2A-NIDS
+cd NIDS
 ```
 
 ### 2. Create a Virtual Environment
