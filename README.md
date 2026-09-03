@@ -40,7 +40,7 @@ This project explores a collaborative agent-based approach to address these chal
 ## Repository Structure
 
 ```text
-Collaborative-A2A-NIDS/
+NIDS/
 │
 ├── CODE/
 │   │
